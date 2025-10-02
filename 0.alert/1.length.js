@@ -10,7 +10,7 @@ function passwordLengthChecker(){
         alert("Password saved successfully");
         var numberOfCharacterLeft = textSize - inputedText.length;
         if (inputedText.length > textSize){
-            alert ("Sorry you are not allowed to enter more than 200 characters the size of your text is "+ inputedText.length )
+            alert ("Sorry you are not allowed to enter more than 200 characters the size of your text is "+ inputedText.length+"\n \n"+inputedText.slice(0,201))
         }else{ 
             alert("You have entered "+ inputedText.length+" Character(s), "+numberOfCharacterLeft +" left");
         }
